@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-02-22T15:24:37.632Z",
+  "technology": {
+    "language": "JavaScript",
+    "framework": "unknown"
+  },
+  "structure": {
+    "hasDocker": false,
+    "hasCompose": false,
+    "hasGit": false
+  },
+  "pixiu": {
+    "active_rules": [],
+    "installed_skills": [],
+    "available_workflows": []
+  }
+}
